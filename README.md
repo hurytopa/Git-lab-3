@@ -1,2 +1,3 @@
-# Git-lab-3
-BOOOOM
+# Git Laboratory Work 3
+
+Автор: Участник 1
